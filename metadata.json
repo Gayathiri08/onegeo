@@ -1,0 +1,5 @@
+{
+  "name": "One-Geo Analyzer",
+  "description": "A full-stack web application for visualizing and analyzing well-log data (LAS) with AI-assisted interpretation, tailored for gas composition analysis.",
+  "requestFramePermissions": []
+}
